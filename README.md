@@ -1,2 +1,2 @@
-# Linear
-First ever Roblox Minecraft and Steam games launcher
+# Mochi
+The next big step to productivity.
